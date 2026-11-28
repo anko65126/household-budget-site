@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kakeibo Ledger — a household budget book</title>
+<meta name="description" content="A household budget book that runs entirely in your browser: ledger, budgets, savings goals and reports for a family's yen.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#/dashboard">
+      <span class="brand-mark">家</span>
+      <span class="brand-text"><strong>Kakeibo Ledger</strong><small>our household budget book</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/ledger" data-route="ledger">Ledger</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-foot">
+  <p>Kakeibo Ledger keeps its book on this device only — no account, no network, nothing sent anywhere. Figures are computed from the ledger as you read them, so every page agrees.</p>
+</footer>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
